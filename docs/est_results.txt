@@ -1,0 +1,13 @@
+test_close_and_archive (test_planner.PlannerTests.test_close_and_archive) ... ok
+test_create_persistence (test_planner.PlannerTests.test_create_persistence) ... ok
+test_csv (test_planner.PlannerTests.test_csv) ... ok
+test_no_sprint (test_planner.PlannerTests.test_no_sprint) ... ok
+test_one_active_sprint (test_planner.PlannerTests.test_one_active_sprint) ... ok
+test_transitions (test_planner.PlannerTests.test_transitions) ... ok
+test_validation (test_planner.PlannerTests.test_validation) ... ok
+test_wip (test_planner.PlannerTests.test_wip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.111s
+
+OK
